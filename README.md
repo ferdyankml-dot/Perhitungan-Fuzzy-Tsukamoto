@@ -11,7 +11,7 @@ Aplikasi Sistem Pendukung Keputusan (SPK) berbasis web menggunakan Python dan St
 
 1. Masuk ke direktori proyek:
    ```powershell
-   cd "D:\Perkuliahan\smt 3\SPK\spk"
+   cd "tempat penyimpanan"
    ```
 
 2. (Opsional) Buat dan aktifkan virtual environment:
@@ -29,5 +29,3 @@ Aplikasi Sistem Pendukung Keputusan (SPK) berbasis web menggunakan Python dan St
    ```powershell
    python -m streamlit run app.py
    ```
-   *(Jika `python` tidak dikenali, gunakan path lengkap Python Anda, misalnya:*
-   `& "C:\Users\ASUS\AppData\Local\Python\pythoncore-3.15-64\python.exe" -m streamlit run app.py`*)*
